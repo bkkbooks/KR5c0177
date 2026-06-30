@@ -1,0 +1,39 @@
+canonical_identifier: bkk:krp/KR5c0177/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0177/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 地衹上將溫太保傳補遺
+  date: '2015-08-29 00:53:58.486534'
+  source:
+    repository: kanripo
+    path: KR5c0177
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0177_000-ZTDZ.yaml, hash: 'sha256:c2753e82b109babd718846b131397503ea477e9cd33884dd0478c10938cf47be'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0177_000-ZTDZ.markers.yaml, hash: 'sha256:7e161300b072bf323586cd7191960e1753ba62e070c0c90fdf10ee8921b26bf8'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0177_SJB_000-180095b
+    span:
+    - body
+    - 0
+    - 1425
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:be1bbc12b234d5a971b38c9d226e816f2f3cdbf8f6a2c63d60b161dd99f59741

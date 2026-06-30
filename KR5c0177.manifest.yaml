@@ -1,0 +1,51 @@
+canonical_identifier: bkk:krp/KR5c0177/v1
+canonical_location: https://kanripo.org/bkk/KR5c0177/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 地衹上將溫太保傳補遺
+  identifiers:
+    alt_id:
+    - DZ0780b
+  date: '2015-08-29 00:53:58.486534'
+  source:
+    repository: kanripo
+    path: KR5c0177
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+  base_edition: HFL
+  edition:
+    short: bkk
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+editions:
+- short: HFL
+  label: 【正統道藏・涵芬樓版】
+- short: ZTDZ
+  label: 【正統道藏・三家本】
+- short: SJB
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0177_000.yaml, hash: 'sha256:06f6554ea5ffbbf1e336f05bc357f884fd329c81cab0b83d03380219157ebc6f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0177_000.markers.yaml, hash: 'sha256:44046557435804966da106f62c4a079386a440fa4dd1c46fb6a4c26714cce542'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0177_HFL_000-001a
+    span:
+    - body
+    - 0
+    - 1425
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:c1cae367ed5b08590469c6f2b0fc82260f7688d52c3ffc084f6a3d8a59b2d8a6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
